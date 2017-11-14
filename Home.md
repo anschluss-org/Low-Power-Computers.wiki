@@ -9,12 +9,10 @@ The Low Power Computer (LPC) project started as an initiative to provide an alte
 The LPC project uses 12V DC powered fanlessMini PCs based on quad-core Intel "Bay Trail" CPUs, and 12V DC powered full HD 15.6" LCD monitors. The system consists of 5-10 client computers attached to a central server via a Gigabit Ethernet switch. The client and server computers only differ in memory and storage features:
 
 * Client Computer
-
  4 GB RAM  
  No internal storage
 
 * Server Computer
-
  8 GB RAM  
  256GB internal solid state drive
 
